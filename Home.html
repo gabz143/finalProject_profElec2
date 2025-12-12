@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<body>
+    <script>
+    document.querySelector(".logo").addEventListener("click", function() {
+        setTimeout(() => {
+            location.reload();
+        }, 250); 
+    });
+</script>
+
+    <header id="header">
+        <nav class="navbar">
+            <h2 class="logo" onclick="location.reload()">Gabriel Gumapac</h2>
+            <ul class="nav-links">
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="menu-btn">&#9776;</button>
+        </nav>
+    </header>
+    <section id="about" class="section">
+        <h1>About Me</h1>
+
+        <div class="about-container">
+            <div class="about-text">
+                <p>
+                    Hi, I'm <strong>Gabriel Calimbayan Gumapac</strong>, a 20-year-old aspiring
+                    Information Technology student with a strong passion for learning and
+                    personal growth. As a working student, I strive to balance academics
+                    and responsibilities while continuing to challenge myself every day.
+                    Outside school and work, you’ll often find me on the basketball court.
+                    I believe in hard work, discipline, and making the most of every opportunity.
+                </p>
+            </div>
+
+            <div class="about-img">
+                <img src="eeaf582b-434e-4cd9-b1e9-34cb6124d309.jpg" alt="Me">
+            </div>
+        </div>
+    </section>
+    <section id="projects" class="section">
+        <h1>My Projects</h1>
+
+        <div class="project-gallery">
+
+            <div class="project-card" id="project1">
+                <img src="GUMAPAC_WEEK2.png" class="project-img">
+                
+               
+            </div>
+
+            <div class="project-card" id="project2">
+                <img src="GGLOGO.png" class="project-img">
+               
+               
+            </div>
+
+            <div class="project-card" id="project3">
+                <img src="gumapac_week3.png" class="project-img">
+                
+                
+            </div>
+
+        </div>
+    </section>
+    <section id="contact" class="section">
+        <h1>Contact Me</h1>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Full Name" required>
+            <input type="email" id="email" placeholder="Email Address" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+
+        <p id="form-status"></p>
+    </section>
+
+   <footer>
+    <div class="footer-logo">Gabriel Gumapac</div>
+
+    <p class="footer-text">© 2025 My Portfolio | All Rights Reserved</p>
+
+    <div class="footer-social">
+       
+    <a href="https://instagram.com/GabrielGumapac" target="https://www.instagram.com/__gabgmpc__?igsh=dno3dDh5OTN1N2E=&utm_source=ig_contact_invite">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="https://github.com/https://github.com/gabz143" target="https://github.com/gabz143">
+        <i class="fab fa-github"></i>
+    </a>
+
+    <a href="https://tiktok.com/@GabrielGumapac" target="https://www.tiktok.com/@gabgmp2?_r=1&_t=ZS-928KJCCXeE5">
+        <i class="fab fa-tiktok"></i>
+    </a>
+</footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Start with Me</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+    <div class="background-design">
+        <div class="circle c1"></div>
+        <div class="circle c2"></div>
+        <div class="circle c3"></div>
+        <div class="circle c4"></div>
+        <div class="circle c5"></div>
+    </div>
+
+    <div class="start-container">
+        <h1 class="title">Welcome to My Portfolio</h1>
+
+        <button id="startBtn" class="start-btn" onclick="goToPortfolio()">
+            START
+        </button>
+    </div>
+
+<script>
+    function goToPortfolio() {
+        let btn = document.getElementById("startBtn");
+        btn.style.background = "white";
+        btn.style.color = "black";
+
+    
+        setTimeout(() => {
+            window.location.href = "Home.html"; 
+        }, 200);
+    }
+</script>
+
+</body>
+</html>
